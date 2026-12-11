@@ -1,16 +1,66 @@
-<h1 align="center">Rhuãn Phablo</h1>
-<p align="center"><strong>Desenvolvedor Full Stack</strong><br>Engenharia de Software · Estácio</p>
-<p align="center"><a href="https://www.linkedin.com/in/rhu%C3%A3n-phablo-569594350/">LinkedIn</a></p>
+# Olá 👋, eu sou Rhuãn Phablo
 
-## 👋 Sobre mim
+🚀 **Desenvolvedor Full Stack | Engenharia de Software na Estácio**  
+🇧🇷 Amaralina, Goiás, Brasil
 
-Sou desenvolvedor full stack e estudante de Engenharia de Software na Estácio. Atuei por dois anos como jovem aprendiz na área administrativa da Renaps, onde usei Megasoft e o sistema do ITR. Essa experiência orienta meu interesse em criar aplicações para quem precisa organizar informações e acompanhar processos no dia a dia.
+Tenho interesse em desenvolver aplicações de ponta a ponta, da interface às regras e aos dados que sustentam o sistema.  
+Atuei como jovem aprendiz na **Prefeitura de Amaralina**, pelo programa da **RENAPSI**, até março de 2026.
 
-## 💻 Desenvolvimento Full Stack
+---
 
-- **Front-end** — interfaces para consultar informações e acompanhar o andamento de tarefas.
-- **Back-end** — regras e dados que sustentam essas funcionalidades.
+## 🌐 Onde me encontrar
 
-## 🎯 Oportunidades
+<p align="left">
+  <a href="https://github.com/rhuanphdev">
+    <img alt="GitHub de Rhuãn Phablo" src="https://img.shields.io/badge/GitHub-RHUANPHDEV-181717?style=for-the-badge&amp;logo=github" />
+  </a>
+  <a href="https://www.linkedin.com/in/rhu%C3%A3n-phablo-569594350/">
+    <img alt="LinkedIn de Rhuãn Phablo" src="https://img.shields.io/badge/LinkedIn-RHU%C3%83N%20PHABLO-0A66C2?style=for-the-badge" />
+  </a>
+</p>
 
-Busco estágio **100% remoto no Brasil** em desenvolvimento de software.
+---
+
+## 🧠 O que eu faço
+
+- 🖥️ Desenvolvimento full stack
+- 🎓 Graduação em Engenharia de Software na Estácio
+- 🏛️ Experiência administrativa em Controle Interno e Arrecadação
+- 📋 Uso do Megasoft e do sistema do ITR nas rotinas da Prefeitura
+
+---
+
+## 🛠️ Áreas de desenvolvimento
+
+### Front-end
+
+![Interfaces web](https://img.shields.io/badge/Interfaces%20Web-3178C6?style=for-the-badge)
+
+### Back-end
+
+![Lógica de aplicação](https://img.shields.io/badge/L%C3%B3gica%20de%20Aplica%C3%A7%C3%A3o-512BD4?style=for-the-badge)
+
+---
+
+## 📊 GitHub Stats
+
+<p align="left">
+  <a href="https://github.com/rhuanphdev">
+    <img height="170" alt="Estatísticas do GitHub de rhuanphdev" src="https://github-readme-stats.vercel.app/api?username=rhuanphdev&amp;show_icons=true&amp;theme=tokyonight" />
+  </a>
+  <a href="https://github.com/rhuanphdev?tab=repositories">
+    <img height="170" alt="Linguagens dos repositórios públicos de rhuanphdev" src="https://github-readme-stats.vercel.app/api/top-langs/?username=rhuanphdev&amp;layout=compact&amp;theme=tokyonight" />
+  </a>
+</p>
+
+---
+
+## 🚀 Como penso desenvolvimento
+
+> A experiência na Prefeitura me ensinou a olhar para um sistema pelo lado de quem usa.  
+> Quero desenvolver aplicações que ajudem as pessoas a registrar informações e acompanhar processos no dia a dia.
+
+---
+
+🎯 Busco estágio **100% remoto em desenvolvimento de software** no Brasil.  
+🤝 Disponível para conversar pelo LinkedIn.

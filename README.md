@@ -71,8 +71,8 @@ I worked as an administrative apprentice at the City of Amaralina through RENAPS
 ## 📊 GitHub Stats
 
 <p align="left">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=rhuanphdev&show_icons=true&theme=tokyonight&count_private=true" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=rhuanphdev&layout=compact&theme=tokyonight" />
+  <img height="170" src="https://github-readme-stats-fast.vercel.app/api?username=rhuanphdev&show_icons=true&theme=tokyonight&count_private=true" />
+  <img height="170" src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=rhuanphdev&layout=compact&theme=tokyonight" />
 </p>
 
 ---

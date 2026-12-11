@@ -1,66 +1,87 @@
-# Olá 👋, eu sou Rhuãn Phablo
+# Hi 👋, I'm Rhuãn Phablo
 
-🚀 **Desenvolvedor Full Stack | Engenharia de Software na Estácio**  
-🇧🇷 Amaralina, Goiás, Brasil
+🚀 **Full Stack Developer | Software Engineering Student at Estácio**  
+🇧🇷 Amaralina, Goiás, Brazil
 
-Tenho interesse em desenvolver aplicações de ponta a ponta, da interface às regras e aos dados que sustentam o sistema.  
-Atuei como jovem aprendiz na **Prefeitura de Amaralina**, pelo programa da **RENAPSI**, até março de 2026.
+I'm a software engineering student interested in building full-stack applications.  
+I worked as an administrative apprentice at the City of Amaralina through RENAPSI, supporting Internal Control and Revenue Collection until March 2026.
 
 ---
 
-## 🌐 Onde me encontrar
+## 🌐 Where to find me
 
 <p align="left">
   <a href="https://github.com/rhuanphdev">
-    <img alt="GitHub de Rhuãn Phablo" src="https://img.shields.io/badge/GitHub-RHUANPHDEV-181717?style=for-the-badge&amp;logo=github" />
+    <img src="https://img.shields.io/badge/GitHub-RHUANPHDEV-181717?style=for-the-badge&logo=github" />
+  </a>
+  <a href="https://www.instagram.com/rhuan.ph_/">
+    <img alt="Instagram de Rhuãn Phablo" src="https://img.shields.io/badge/Instagram-@RHUAN.PH__-E4405F?style=for-the-badge&logo=instagram&logoColor=white" />
   </a>
   <a href="https://www.linkedin.com/in/rhu%C3%A3n-phablo-569594350/">
-    <img alt="LinkedIn de Rhuãn Phablo" src="https://img.shields.io/badge/LinkedIn-RHU%C3%83N%20PHABLO-0A66C2?style=for-the-badge" />
+    <img src="https://img.shields.io/badge/LinkedIn-RHU%C3%83N%20PHABLO-0A66C2?style=for-the-badge" />
   </a>
 </p>
 
 ---
 
-## 🧠 O que eu faço
+## 🧠 What I do
 
-- 🖥️ Desenvolvimento full stack
-- 🎓 Graduação em Engenharia de Software na Estácio
-- 🏛️ Experiência administrativa em Controle Interno e Arrecadação
-- 📋 Uso do Megasoft e do sistema do ITR nas rotinas da Prefeitura
+-   🏗️ SaaS & High-scale systems
+-   ⚡ Performance optimization
+-   🧩 Clean architecture & system design
+-   🔐 Secure APIs & authentication
+-   💳 Payments, subscriptions & business logic
+-   🤖 Automation & integrations
+-   📊 Dashboards & analytics
+-   🎓 Teaching & mentoring developers
 
 ---
 
-## 🛠️ Áreas de desenvolvimento
+## 🛠️ Tech Stack
 
-### Front-end
+### Frontend
 
-![Interfaces web](https://img.shields.io/badge/Interfaces%20Web-3178C6?style=for-the-badge)
+![JavaScript](https://img.shields.io/badge/JavaScript-FFD43B?style=for-the-badge&logo=javascript&logoColor=000)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript)
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs)
+![Tailwind](https://img.shields.io/badge/TailwindCSS-38BDF8?style=for-the-badge&logo=tailwindcss)
+![Styled Components](https://img.shields.io/badge/Styled--Components-DB7093?style=for-the-badge&logo=styled-components)
 
-### Back-end
+### Backend
 
-![Lógica de aplicação](https://img.shields.io/badge/L%C3%B3gica%20de%20Aplica%C3%A7%C3%A3o-512BD4?style=for-the-badge)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs)
+![.NET](https://img.shields.io/badge/.NET-512BD4?style=for-the-badge&logo=dotnet)
+![C#](https://img.shields.io/badge/C%23-512BD4?style=for-the-badge&logo=csharp)
+![Prisma](https://img.shields.io/badge/Prisma-2D3748?style=for-the-badge&logo=prisma)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql)
+
+### DevOps & Tools
+
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker)
+![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel)
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonaws)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git)
+![Insomnia](https://img.shields.io/badge/Insomnia-5849BE?style=for-the-badge&logo=insomnia)
+![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma)
 
 ---
 
 ## 📊 GitHub Stats
 
 <p align="left">
-  <a href="https://github.com/rhuanphdev">
-    <img height="170" alt="Estatísticas do GitHub de rhuanphdev" src="https://github-readme-stats.vercel.app/api?username=rhuanphdev&amp;show_icons=true&amp;theme=tokyonight" />
-  </a>
-  <a href="https://github.com/rhuanphdev?tab=repositories">
-    <img height="170" alt="Linguagens dos repositórios públicos de rhuanphdev" src="https://github-readme-stats.vercel.app/api/top-langs/?username=rhuanphdev&amp;layout=compact&amp;theme=tokyonight" />
-  </a>
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=rhuanphdev&show_icons=true&theme=tokyonight&count_private=true" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=rhuanphdev&layout=compact&theme=tokyonight" />
 </p>
 
 ---
 
-## 🚀 Como penso desenvolvimento
+## 🚀 Philosophy
 
-> A experiência na Prefeitura me ensinou a olhar para um sistema pelo lado de quem usa.  
-> Quero desenvolver aplicações que ajudem as pessoas a registrar informações e acompanhar processos no dia a dia.
+> _I write code for whoever has to change it next. Most of the time, that's me a few weeks later._
 
 ---
 
-🎯 Busco estágio **100% remoto em desenvolvimento de software** no Brasil.  
-🤝 Disponível para conversar pelo LinkedIn.
+🎯 Open to fully remote software development internships in Brazil.  
+🤝 Connect with me on LinkedIn.
